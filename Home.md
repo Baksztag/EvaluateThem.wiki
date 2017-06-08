@@ -23,8 +23,8 @@
       o wszystkich encjach z tabeli. Prefix „Get”:
 		„GetSomething”		(Something zawsze w liczbie mnogiej)
     - Dostawanie przefiltorwanych encji z tabeli - procedury te zwracają tabele z danymi o 
-    spełniającymi pewne predykaty. Prefix „Get”:
+      spełniającymi pewne predykaty. Prefix „Get”:
 	  „GetSomethingBySomeField”	(Something zawsze w liczbie mnogiej, SomeField w pojedynczej)
     - Ustawianie danych - procedury te ustawiają pewne pola pewnych encji. 
-    Zawsze jedną encję naraz. Prefix „Set”. SomeField to pole do zmiany, Something to nazwa tabeli:
+      Zawsze jedną encję naraz. Prefix „Set”. SomeField to pole do zmiany, Something to nazwa tabeli:
 	 „SetSomeFieldInSomething”		(SomeField, Something zawsze w l. pojedynczej)
