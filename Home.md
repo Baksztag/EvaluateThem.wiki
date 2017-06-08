@@ -3,8 +3,8 @@
 
 
 ## Baza Danych
-Do utworzenia bazy danych wykorzystano mySQL. 
-Przyjęto następującą konwencję nazewniczą:
+    Do utworzenia bazy danych wykorzystano mySQL. 
+    Przyjęto następującą konwencję nazewniczą:
 
 ### Nazwy tabel:
 Nazwa tabeli to liczba pojedyncza (nazwa dla pojedynczej encji, 
